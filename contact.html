@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 py-10 px-4">
+<h1 class="text-2xl font-bold text-center mb-6">お問い合わせフォーム</h1>
+<form action="" method="post" class="max-w-lg mx-auto bg-white p-8 rounded-lg space-y-5">
+    <div>
+        <label for="user-name" class="block text-sm font-bold mb-1">お名前（必須） :</label>
+        <input type="text" id="user-name" name="name" required
+        class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+    </div>
+
+    <div>
+        <label for="user-email" class="block text-sm font-bold mb-1">メールアドレス（必須） :</label>
+        <input type="email" id="user-email" name="email required"
+        class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+    </div>
+
+    <div>
+        <label for="user-tel" class="block text-sm font-bold mb-1">電話番号 ：</label>
+        <input type="tel" id="user-tel" name="tel" placeholder="例：090-1234-5678"
+        class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+    </div>
+
+    <div>
+        <label for="inquiry-type" class="block text-sm font-bold mb-1">お問合せ種別：</label>
+        <select id="inquiry-type" name="category"
+        class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <option value="consult">システム開発のご相談</option>
+            <option value="estimate">お見積りのご依頼</option>
+            <option value="other">その他</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="inquiry-body" class="block text-sm font-bold mb-1">お問い合わせ内容：</label>
+        <textarea id="inquiry-body" name="message" rows="5" cols="40"
+        class="w-full border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+    </div>
+
+    <div class="flex items-center gap-2">
+        <input type="checkbox" id="inquiry-check" name="agree" value="1" required
+        class="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+        <label for="inquiry-check" class="text-sm text-gray-700 cursor-pointer">プライバシーポリシーに同意する</label>      
+    </div>
+
+    <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded transition">送信する</button>
+</form>
+    
+</body>
+</html>
